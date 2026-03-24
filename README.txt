@@ -10,7 +10,11 @@ capturas de pantalla para casos fallidos.
 Al iniciar la ejecucion, se instalar en el driver, la extension AdBlock, esto debido a que la publicidad de
 la pagina, esconde los elementos usados y genera errores en la ejecucion.
 
+Versiones:
 
+Java 21.0.10
+Apache Maven 3.9.8
+Intellij IDE 2025.3.4
 
 Uso:
 
